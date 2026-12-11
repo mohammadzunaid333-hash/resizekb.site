@@ -1,0 +1,8 @@
+{
+  "name": "ResizeKB",
+  "description": "Free browser-only photo and signature resizer to exact KB sizes for Indian online application forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
